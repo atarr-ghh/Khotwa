@@ -1,6 +1,6 @@
 # خُطوة – Android APK
 
-This project wraps the supplied خُطوة web app in an Android WebView. The HTML, CSS, JavaScript, and images are bundled locally, so the core app opens without an internet connection. User progress remains in the app's local WebView storage on that device.
+This project wraps the supplied خُطوة web app in an Android WebView. The HTML, CSS, JavaScript, and images are bundled llocally so the core app opens without an internet connection. User progress remains in the app's local WebView storage on that device.
 
 ## Build an APK with GitHub Actions
 1. Create a new empty GitHub repository.
